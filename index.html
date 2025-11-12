@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-[#0F041C] font-Satoshi">
+    <header>
+      <nav>
+        <div class="container mx-auto flex-still py-10 px-5 sm:px-0">
+          <div class="hamburger md:hidden">
+            <i
+              class="text-[#FFFFFFCC] cursor-pointer transition-all duration-500 hover:text-mainColor text-[18px] fa-solid fa-bars"
+            ></i>
+          </div>
+          <ul class="flex gap-5 hidden md:flex">
+            <li
+              class="font-normal text-[16px] leading-[150%] text-[#FFFFFFCC] transition-all duration-500 hover:text-white"
+            >
+              <a href="">Home</a>
+            </li>
+            <li
+              class="font-normal text-[16px] leading-[150%] text-[#FFFFFFCC] transition-all duration-500 hover:text-white"
+            >
+              <a href="">Catalog</a>
+            </li>
+            <li
+              class="font-normal text-[16px] leading-[150%] text-[#FFFFFFCC] transition-all duration-500 hover:text-white"
+            >
+              <a href="">Contact</a>
+            </li>
+            <li
+              class="font-normal text-[16px] leading-[150%] text-[#FFFFFFCC] transition-all duration-500 hover:text-white"
+            >
+              <a href="">Features</a>
+            </li>
+          </ul>
+          <div class="logo">
+            <img src="./imgs/logo.png" alt="" />
+          </div>
+          <form class="flex gap-5 items-center" action="">
+            <div
+              class="inputBtn bg-[#FFFFFF0D] py-2.5 px-5 rounded-sm flex items-center gap-15"
+            >
+              <input
+                class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] outline-none hidden lg:flex"
+                type="text"
+                placeholder="Search games & products.."
+              />
+              <i
+                class="text-[#BEAFC3] text-[16px] cursor-pointer transition-all duration-500 hover:text-mainColor fa-solid fa-magnifying-glass"
+              ></i>
+            </div>
+            <i
+              class="text-[#BEAFC3] text-[16px] cursor-pointer transition-all duration-500 hover:text-mainColor fa-solid fa-bag-shopping"
+            ></i>
+          </form>
+        </div>
+      </nav>
+      <div class="hero">
+        <div
+          class="container mx-auto py-10 pt-15 px-5 sm:px-0 flex-still flex-col md:flex-row"
+        >
+          <div class="info md:w-[45%]">
+            <span
+              class="font-medium text-[14px] sm:text-[16px] leading-[100%] tracking-[6%] uppercase text-[#FFFFFFCC]"
+              >Virtual Headsets</span
+            >
+            <h1>Experience a new dimension of reality</h1>
+            <p class="mb-8">
+              <i class="text-[#BF23F5] mr-1 text-[14px] fa-solid fa-star"></i>
+              Step into the future with our virtual headset, come to life right
+              before your eyes
+            </p>
+            <div class="btns flex gap-3 mb-8 flex-wrap">
+              <button class="flex items-center gap-3">
+                Visit Sttore <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button class="flex items-center gap-3">
+                <i class="fa-brands fa-wpexplorer"></i> Explore
+              </button>
+            </div>
+            <span
+              class="font-bold text-[14px] leading-[100%] tracking-[8%] uppercase text-mainColor"
+              >FOLLOW US</span
+            >
+            <div class="flex gap-3 mt-5">
+              <div
+                class="w-8 h-8 rounded-sm border border-[#FFFFFF1A] flex justify-center items-center cursor-pointer transition-all duration-500 hover:bg-[#FFFFFF1A]"
+              >
+                <i class="text-mainColor text-[18px] fa-brands fa-twitter"></i>
+              </div>
+              <div
+                class="w-8 h-8 rounded-sm border border-[#FFFFFF1A] flex justify-center items-center cursor-pointer transition-all duration-500 hover:bg-[#FFFFFF1A]"
+              >
+                <i
+                  class="text-mainColor text-[18px] fa-brands fa-instagram"
+                ></i>
+              </div>
+              <div
+                class="w-8 h-8 rounded-sm border border-[#FFFFFF1A] flex justify-center items-center cursor-pointer transition-all duration-500 hover:bg-[#FFFFFF1A]"
+              >
+                <i class="text-mainColor text-[18px] fa-brands fa-discord"></i>
+              </div>
+              <div
+                class="w-8 h-8 rounded-sm border border-[#FFFFFF1A] flex justify-center items-center cursor-pointer transition-all duration-500 hover:bg-[#FFFFFF1A]"
+              >
+                <i class="text-mainColor text-[18px] fa-brands fa-facebook"></i>
+              </div>
+            </div>
+          </div>
+          <div class="image relative md:w-1/2">
+            <img
+              class="mr-10 w-full border-b-2 border-[#BD00FF]"
+              src="./imgs/heroImg.png"
+              alt=""
+            />
+            <img
+              class="absolute -left-45 -top-5 hidden lg:flex"
+              src="./imgs/hero1.png"
+              alt=""
+            />
+            <img
+              class="absolute top-30 right-0 hidden lg:flex"
+              src="./imgs/hero2.png"
+              alt=""
+            />
+            <div class="flex gap-5 sm:gap-10 mt-5 flex-wrap">
+              <h4
+                class="font-normal text-[16px] sm:text-[20px] leading-[100%] text-[#FFFFFF99]"
+              >
+                <i class="text-mainColor mr-3 fa-solid fa-user-graduate"></i>
+                Enhanced Education
+              </h4>
+              <h4
+                class="font-normal text-[16px] sm:text-[20px] leading-[100%] text-[#FFFFFF99]"
+              >
+                <i class="text-mainColor mr-3 fa-solid fa-chalkboard-user"></i>
+                Training and Simulation
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="our">
+        <div
+          class="container mx-auto py-20 px-5 sm:px-0 flex-still flex-col-reverse md:flex-row"
+        >
+          <div class="image md:w-[45%] relative flex justify-center">
+            <img class="absolute top-12 w-full" src="./imgs/our2.png" alt="" />
+            <img
+              class="left-30 w-[75%] drop-shadow-2xl drop-shadow-[#310443]"
+              src="./imgs/ourImg.png"
+              alt=""
+            />
+          </div>
+          <div class="info md:w-[55%]">
+            <h2 class="mb-5">
+              Our Virtual Headsets Shine with Unique Features!
+            </h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  High-resolution OLED or LCD screens: Provide sharp and clear
+                  visuals.
+                </p>
+              </li>
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  Refresh rate: Higher refresh rates reduce motion sickness and
+                  provide.
+                </p>
+              </li>
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  Inside-out tracking: Built-in sensors (cameras or other
+                  sensors).
+                </p>
+              </li>
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  Eye tracking: Monitors the movement of the user's eyes,
+                  allowing for more.
+                </p>
+              </li>
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  High-resolution OLED or LCD screens: Provide sharp and clear
+                  visuals.
+                </p>
+              </li>
+              <li class="flex gap-2">
+                <div>
+                  <i class="text-[#3DDEEDE5] text-[14px] fa-solid fa-star"></i>
+                </div>
+                <p>
+                  Refresh rate: Higher refresh rates reduce motion sickness and
+                  provide.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="about">
+        <div
+          class="container mx-auto py-20 pb-70 sm:pb-60 md:pb-35 px-5 sm:px-0 flex-still flex-col md:flex-row"
+        >
+          <div class="info md:w-[45%]">
+            <h2 class="w-[80%] mb-5">Jane Wilson, Gaming Creator</h2>
+            <p class="mb-5">
+              A virtual headset creator is an individual or company that
+              specializes in designing and manufacturing virtual reality
+              headsets, also known as VR headsets.
+            </p>
+            <button class="bg-[#3DDEED1A] border-none hover:bg-[#3DDEED]">
+              Read my blog <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <div class="flex gap-5 items-center mt-5">
+              <div class="imgs flex">
+                <img
+                  class="cursor-pointer"
+                  src="./imgs/aboutImages1.png"
+                  alt=""
+                />
+                <img
+                  class="-ml-8 cursor-pointer"
+                  src="./imgs/aboutImages2.png"
+                  alt=""
+                />
+                <img
+                  class="-ml-8 cursor-pointer"
+                  src="./imgs/aboutImages3.png"
+                  alt=""
+                />
+                <img
+                  class="-ml-8 cursor-pointer"
+                  src="./imgs/aboutImages4.png"
+                  alt=""
+                />
+                <img
+                  class="-ml-8 cursor-pointer"
+                  src="./imgs/aboutImages5.png"
+                  alt=""
+                />
+              </div>
+              <h4
+                class="font-medium text-[18px] sm:text-[24px] leading-[22px] text-mainColor"
+              >
+                +258K Views
+              </h4>
+            </div>
+          </div>
+          <div class="image md:w-[55%] relative">
+            <img class="w-full" src="./imgs/aboutImg.png" alt="" />
+            <div
+              class="content rounded-lg bg-mainColor w-full md:w-[70%] p-5 -bottom-60 sm:-bottom-45 absolute md:-left-20 md:-bottom-20"
+            >
+              <div class="flex gap-2 items-center mb-3">
+                <img src="./imgs/aboutImg2.png" alt="" />
+                <div>
+                  <h5
+                    class="font-semibold text-[16px] tracking-[-0.3px] text-[#141619]"
+                  >
+                    Jane Wilson
+                  </h5>
+                  <h5
+                    class="font-normal text-[16px] tracking-[-0.3px] text-[#687684]"
+                  >
+                    @jjwilson
+                  </h5>
+                </div>
+              </div>
+              <h4
+                class="font-normal text-[22px] leading-[31px] tracking-[-0.7px] text-[#141619] mb-3"
+              >
+                Virtual headsets of the future is live!
+              </h4>
+              <h5
+                class="font-normal text-[16px] tracking-[-0.3px] text-[#687684] mb-5"
+              >
+                09:28 · 2/21/20 ·
+                <span class="text-[#4C9EEB]">Twitter Web App</span>
+              </h5>
+              <hr class="text-[#BDC5CD] mb-3" />
+              <div class="flex gap-5">
+                <h5
+                  class="font-normal text-[16px] tracking-[-0.3px] text-[#687684] mb-5"
+                >
+                  <span class="font-semibold text-[#141619]">24,5k</span>
+                  Retweets
+                </h5>
+                <h5
+                  class="font-normal text-[16px] tracking-[-0.3px] text-[#687684] mb-5"
+                >
+                  <span class="font-semibold text-[#141619]">104,21k</span>
+                  Likes
+                </h5>
+              </div>
+              <hr class="text-[#BDC5CD] mb-3" />
+              <div class="flex justify-around">
+                <i
+                  class="text-[#687684] transition-all duration-500 cursor-pointer hover:text-[#0F041C] fa-regular fa-message"
+                ></i>
+                <i
+                  class="text-[#687684] transition-all duration-500 cursor-pointer hover:text-[#0F041C] fa-solid fa-retweet"
+                ></i>
+                <i
+                  class="text-[#687684] transition-all duration-500 cursor-pointer hover:text-[#0F041C] fa-regular fa-heart"
+                ></i>
+                <i
+                  class="text-[#687684] transition-all duration-500 cursor-pointer hover:text-[#0F041C] fa-solid fa-arrow-up-from-bracket"
+                ></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="games">
+        <div class="container mx-auto py-20 px-5 sm:px-0">
+          <div class="info flex-still flex-col md:flex-row mb-10">
+            <h2>Top Games</h2>
+            <p class="md:w-[30%]">
+              If you buy video 2 games, you will receive 1 video game for free,
+              along with a 50% discount.
+            </p>
+            <div class="btns flex gap-3 hidden md:flex">
+              <div
+                class="w-10 h-10 rounded-sm bg-[#3DDEED1A] flex items-center justify-center cursor-pointer transition-all duration-500 hover:scale-97"
+              >
+                <i class="text-[#3DDEED] fa-solid fa-arrow-left"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-sm bg-[#3DDEED1A] flex items-center justify-center cursor-pointer transition-all duration-500 hover:scale-97"
+              >
+                <i class="text-[#3DDEED] fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card relative overflow-hidden flex-still flex-nowrap">
+            <div class="box w-[300px] md:w-[380px] shrink-0">
+              <div class="imgs overflow-hidden group">
+                <img
+                  class="transition-all duration-500 group-hover:scale-105 w-full"
+                  src="./imgs/gamesImg1.png"
+                  alt=""
+                />
+              </div>
+              <h3 class="mt-3">Horizon : Call of the mountain</h3>
+            </div>
+            <div class="box w-[300px] md:w-[380px] shrink-0">
+              <div class="imgs overflow-hidden group">
+                <img
+                  class="transition-all duration-500 group-hover:scale-105 w-full"
+                  src="./imgs/gamesImg2.png"
+                  alt=""
+                />
+              </div>
+              <h3 class="mt-3">Half - Life : ALYX</h3>
+            </div>
+            <div class="box w-[300px] md:w-[380px] shrink-0">
+              <div class="imgs overflow-hidden group">
+                <img
+                  class="transition-all duration-500 group-hover:scale-105 w-full"
+                  src="./imgs/gamesImg3.png"
+                  alt=""
+                />
+              </div>
+              <h3 class="mt-3">Fight Night Champion</h3>
+            </div>
+            <div class="box w-[300px] md:w-[380px] shrink-0">
+              <div class="imgs overflow-hidden group">
+                <img
+                  class="transition-all duration-500 group-hover:scale-105 w-full"
+                  src="./imgs/gamesImg4.png"
+                  alt=""
+                />
+              </div>
+              <h3 class="mt-3">Call of Duty : Coold War</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="FAQ">
+        <div
+          class="container mx-auto py-20 px-5 sm:px-0 flex flex-col items-center"
+        >
+          <h2 class="text-center mb-10">F.A.Q.</h2>
+          <div class="card w-full sm:w-[70%] grid gap-5">
+            <div class="box bg-[#1B1127] rounded-lg py-4 px-6 flex justify-between gap-5">
+              <h4 class="font-bold text-[16px] md:text-[24px] leading-[130%] tracking-[-2%] text-mainColor"
+              > What are the different types of virtual headsets available? </h4>
+              <div> <i class="text-mainColor cursor-pointer transition-all duration-500 hover:text-[#BD00FF] fa-solid fa-arrow-down"></i>
+              </div>
+            </div>
+            <div class="box bg-[#1B1127] rounded-lg py-4 px-6 flex justify-between gap-5">
+              <h4 class="font-bold text-[16px] md:text-[24px] leading-[130%] tracking-[-2%] text-mainColor"
+              > How does a virtual headset work?</h4>
+              <div> <i class="text-mainColor cursor-pointer transition-all duration-500 hover:text-[#BD00FF] fa-solid fa-arrow-down"></i>
+              </div>
+            </div>
+            <div class="box bg-[#1B1127] rounded-lg py-4 px-6 flex justify-between gap-5">
+              <h4 class="font-bold text-[16px] md:text-[24px] leading-[130%] tracking-[-2%] text-mainColor"
+              > Do I need a powerful computer to use a virtual headset?</h4>
+              <div> <i class="text-mainColor cursor-pointer transition-all duration-500 hover:text-[#BD00FF] fa-solid fa-arrow-down"></i>
+              </div>
+            </div>
+            <div class="box bg-[#1B1127] rounded-lg py-4 px-6 flex justify-between gap-5">
+              <h4 class="font-bold text-[16px] md:text-[24px] leading-[130%] tracking-[-2%] text-mainColor"
+              > What are the main applications of virtual headsets?</h4>
+              <div> <i class="text-mainColor cursor-pointer transition-all duration-500 hover:text-[#BD00FF] fa-solid fa-arrow-down"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-[#1B1127]">
+        <div class="container mx-auto py-10 px-5 sm:px-0">
+            <div class="card flex-still items-start flex-col md:flex-row">
+                <div class="box">
+                    <img src="./imgs/logo.png" alt="">
+                    <div class="flex gap-5 mb-5 mt-5">
+                        <i class="text-mainColor transition-all duration-500 cursor-pointer hover:text-gray-300 fa-brands fa-twitter"></i>
+                        <i class="text-mainColor transition-all duration-500 cursor-pointer hover:text-gray-300 fa-brands fa-instagram"></i>
+                        <i class="text-mainColor transition-all duration-500 cursor-pointer hover:text-gray-300 fa-brands fa-discord"></i>
+                        <i class="text-mainColor transition-all duration-500 cursor-pointer hover:text-gray-300 fa-brands fa-facebook"></i>
+                    </div>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC]">(+994) 199-28-786</h6>
+                </div>
+                <div class="box">
+                    <h4 class="font-bold text-[18px] leading-[100%] text-mainColor mb-5">Menu</h4>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer mb-4">Home</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer mb-4">Catalog</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer mb-4">Features</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer mb-4">Contact</h6>
+                </div>
+                <div class="box">
+                    <h4 class="font-bold text-[18px] leading-[100%] text-mainColor mb-5">Company</h4>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer  mb-4">Login</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer  mb-4">Sign Up</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer  mb-4">Privacy</h6>
+                    <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer  mb-4">Products</h6>
+                </div>
+                <div class="box md:w-[30%]">
+                    <h4 class="font-bold text-[18px] leading-[100%] text-mainColor mb-5">Subscribe Our News Letter</h4>
+                    <p class="mb-5">Sure, please provide your email address to subscribe to newsletter</p>
+                    <form class="flex flex-col sm:flex-row gap-2 flex-wrap" action="">
+                        <input class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] border border-[#FFFFFF33] rounded-l-sm outline-none px-5 py-3" type="email" placeholder="Enter your mail..." required>
+                        <button class="" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="mt-10 mb-5 h-0.5 bg-linear-to-r from-[#BD00FF00] via-[#BD00FF82] to-[#BD00FF00] border-none">
+            <div class="flex justify-center">
+                <h6 class="font-normal text-[16px] leading-[100%] text-[#FFFFFFCC] cursor-pointer ">© 2023 Your Company Name. All rights reserved.</h6>
+            </div>
+        </div>
+    </footer>
+  </body>
+</html>

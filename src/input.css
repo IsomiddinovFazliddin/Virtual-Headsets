@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-Satoshi: "Plus Jakarta Sans", sans-serif;
+  --color-mainColor: #ffffff;
+}
+
+@layer components {
+  .flex-still {
+    @apply flex justify-between items-center gap-5;
+  }
+}
+
+@layer base {
+  button {
+    @apply font-medium text-[18px] leading-[100%] text-mainColor rounded-[4px] py-3 px-5 border border-[#FFFFFF33] cursor-pointer transition-all duration-500 ease-in-out hover:bg-[#3DDEED] hover:text-[#182627];
+  }
+  p {
+    @apply font-medium text-[14px] sm:text-[16px] leading-[150%] text-[#FFFFFFCC];
+  }
+  h1 {
+    @apply font-bold text-[34px] sm:text-[50px] md:text-[70px] leading-[120%] tracking-[-2%] text-mainColor mb-8 mt-8;
+  }
+  h2{
+    @apply font-bold text-[24px] sm:text-[40px] md:text-[56px] leading-[130%] tracking-[-2%] text-mainColor;
+  }
+  h3{
+    @apply font-bold text-[16px] sm:text-[26px] leading-[130%] tracking-[-2%] text-mainColor cursor-pointer transition-all duration-500 hover:text-[#BD00FF];
+  }
+}
